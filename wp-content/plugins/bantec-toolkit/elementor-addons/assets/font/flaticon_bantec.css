@@ -1,6 +1,6 @@
 @font-face {
   font-family: "flaticon_bantec";
-  src: url("./flaticon_bantec.woff2?14164428dd7751f4c89e1bd0dd0324df") format("woff2"), url("./flaticon_bantec.woff?14164428dd7751f4c89e1bd0dd0324df") format("woff"), url("./flaticon_bantec.eot?14164428dd7751f4c89e1bd0dd0324df#iefix") format("embedded-opentype"), url("./flaticon_bantec.ttf?14164428dd7751f4c89e1bd0dd0324df") format("truetype"), url("./flaticon_bantec.svg?14164428dd7751f4c89e1bd0dd0324df#flaticon_bantec") format("svg");
+  src: url("https://ronfox12.github.io/stjames/wp-content/plugins/bantec-toolkit/elementor-addons/assets/font/flaticon_bantec.woff2?14164428dd7751f4c89e1bd0dd0324df") format("woff2"), url("https://ronfox12.github.io/stjames/wp-content/plugins/bantec-toolkit/elementor-addons/assets/font/flaticon_bantec.woff?14164428dd7751f4c89e1bd0dd0324df") format("woff"), url("https://ronfox12.github.io/stjames/wp-content/plugins/bantec-toolkit/elementor-addons/assets/font/flaticon_bantec.eot?14164428dd7751f4c89e1bd0dd0324df#iefix") format("embedded-opentype"), url("https://ronfox12.github.io/stjames/wp-content/plugins/bantec-toolkit/elementor-addons/assets/font/flaticon_bantec.ttf?14164428dd7751f4c89e1bd0dd0324df") format("truetype"), url("https://ronfox12.github.io/stjames/wp-content/plugins/bantec-toolkit/elementor-addons/assets/font/flaticon_bantec.svg?14164428dd7751f4c89e1bd0dd0324df#flaticon_bantec") format("svg");
 }
 i[class^=flaticon-]:before, i[class*=" flaticon-"]:before {
   font-family: flaticon_bantec !important;
